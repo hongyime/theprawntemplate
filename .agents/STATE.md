@@ -15,3 +15,12 @@ Remove the optional personal security contact while retaining private vulnerabil
 ## Repository standards manifest - 2026-09-27
 
 Seed STANDARDS.md (authoritative fleet standards manifest) so new repos created from this template inherit it, plus opt-in GHCR packaging scaffolding under .github/optional/ (docker-publish.yml + ghcr-retention.cjs + README) for repos that publish containers. STANDARDS.md is also maintained in sourcerepo and propagated fleet-wide via the sync allowlist. Derived from a live 79-repo compliance audit.
+
+## 2026-12-09 - STATE/JOURNAL git hooks added to template
+
+- Ported generic `githooks/pre-commit` + `githooks/commit-msg` from
+  theprawnskills (no skill-sync machinery): new repos now inherit the
+  STATE.md-staging rule (files outside `.agents/` require a STATE.md update,
+  12 KB cap) and the JOURNAL.md-line rule for feat/fix/refactor/perf/revert.
+- AGENTS.md obligation 5 documents both hooks; enable per clone with
+  `git config core.hooksPath githooks`.
