@@ -43,6 +43,11 @@ Your obligations:
 2. As you work, update `.agents/STATE.md` after each meaningful step.
 3. For durable decisions, append one dated line to `.agents/JOURNAL.md`.
 4. Before a long or risky stretch, write a handoff in `.agents/handoffs/`.
+5. Repos created from this template ship `githooks/pre-commit` and
+   `githooks/commit-msg`, which enforce (2): any commit touching files outside
+   `.agents/` must also stage `.agents/STATE.md` (capped at 12 KB), and
+   feat/fix/refactor/perf/revert commits must add a `.agents/JOURNAL.md` line.
+   Enable once per clone: `git config core.hooksPath githooks`.
 
 Keep `STATE.md` short and current. Put durable decisions in `JOURNAL.md`. Put
 detailed resume notes in timestamped files under `.agents/handoffs/` so multiple
