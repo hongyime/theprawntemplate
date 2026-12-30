@@ -1,13 +1,22 @@
-# Project State
+# STATE
 
-Current task: none.
+**Updated:** YYYY-MM-DD
+**Branch:** `main`
 
-Last meaningful change: repository created from `hongyime/theprawntemplate`.
+## VERIFIED
 
-Next step: replace this template with real project state when an active task
-needs cross-agent handoff.
+- Repository created from `hongyime/theprawntemplate`.
 
-Notes:
+## INFERRED
 
-- Do not store secrets or personal details here.
-- Use `.agents/handoffs/` for longer handoffs.
+- Nothing yet.
+
+## PENDING
+
+- Replace this starter with real project state; add tests, then set
+  allow_no_tests: false in .github/workflows/ci.yml.
+
+## BLOCKED
+
+- None. Do not store secrets or personal details here; use
+  `.agents/handoffs/` for longer handoffs.
